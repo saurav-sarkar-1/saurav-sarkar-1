@@ -1,6 +1,17 @@
-## Hi there 👋
+<!-- Creative Technical Greeting -->
 
-I'm Saurav Sarkar, a passionate software architect and developer with 20 years of experience designing, building, and leading technology solutions across diverse industries.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+Saurav+%F0%9F%91%8B;20%2B+years+crafting+code+%26+architecture!;Turning+ideas+into+robust+solutions." alt="Typing SVG" />
+</p>
+
+<pre align="center">
+$ whoami
+saurav_sarkar@software-architect
+$ uptime
+20+ years of uptime in software engineering
+</pre>
+
+I'm Saurav Sarkar, a passionate software architect and developer with 20+ years of experience designing, building, and leading technology solutions across diverse industries.
 
 ---
 
